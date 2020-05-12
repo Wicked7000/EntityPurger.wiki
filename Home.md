@@ -49,15 +49,21 @@ This will enable logging when entities are purged. (true/false, default: false)
 
 **whitelist**
 
-The names of entities to be whitelisted (the only entities that will purged), if whitelist has non-zero entries then an entity has to be in this list to be purged.
+The names of entities to be whitelisted (the only entities that will purged), if whitelist has non-zero entries then an entity has to be in this list to be purged. The names of these entities support Regex as show below:
 
- 
+```json
+"whitelist": ["net.minecraft.entity.passive.*"]
+```
+The above configuration will match all passive mobs in standard minecraft. (Allowing them to be purged)
 
 **blacklist**
 
-The names of entities to be blacklisted (the only entities that will not be purged), if blacklist has non-zero entries then an entity has to not be in this list to be purged.
+The names of entities to be blacklisted (the only entities that will not be purged), if blacklist has non-zero entries then an entity has to not be in this list to be purged. The names of these entities support Regex as shown below:
 
- 
+```json
+"blacklist": ["net.minecraft.entity.passive.*"]
+```
+The above configuration will match all passive mobs in standard minecraft. (Stopping them from being purged)
 
 **defaultThreshold**
 
