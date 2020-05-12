@@ -4,31 +4,31 @@
 
 ***
 
-All commands require OP to be used, in singleplayer they can be used without cheats enabled. (survival)
+All commands require OP to be used (including look), in singleplayer they can be used without cheats enabled. (survival)
 
 * **/entitypurge force**
 
-will cause the entitypurger to run by force (even if you have disabled with the /entitypurge disable command)
+Run the purge operation immediately (even if you have disabled with the /entitypurge disable command)
 
 * **/entitypurge enable**
 
-re-enables the timer that runs to purge entities
+Re-enables the timer to purge entities
 
 * **/entitypurge disable**
 
-Disables the timer that runs to purge entities
+Disables the timer to purge entities
 
 * **/entitypurge list**
 
-Will list entities grouped by their name into chat (also grouped by dimension)
+Lists entities grouped by their current dimension and name (Canonical Name)
 
 * **/entitypurge reload**
 
-will reload the configuration file. (Any errors in loading will be sent back in the console / to the sender)
+Reloads the entitypurger configuration file. (Any errors in loading will be sent back in the console / to the sender)
 
 * **/entitypurge look**
 
-This will display entity names above an entities head. **NOTE:** Requires the mod to be installed client-side to work.
+This will display entity names (Canonical Name) above an entities head. Primarily used to help find the names of entities that may be causing problems especially with mod entities where the canonical name may not be known. **NOTE:** Requires the mod to be installed client-side to work.
 
 ## Config
 
@@ -49,7 +49,7 @@ This will enable logging when entities are purged. (true/false, default: false)
 
 **whitelist**
 
-The names of entities to be whitelisted (the only entities that will purged), if whitelist has non-zero entries then an entity has to be in this list to be purged. The names of these entities support Regex as show below:
+The names of entities (CanonicalName) to be whitelisted (the only entities that will purged), if whitelist has non-zero entries then an entity has to be in this list to be purged. The names of these entities support Regex as show below:
 
 ```json
 "whitelist": ["net.minecraft.entity.passive.*"]
@@ -58,7 +58,7 @@ The above configuration will match all passive mobs in standard minecraft. (Allo
 
 **blacklist**
 
-The names of entities to be blacklisted (the only entities that will not be purged), if blacklist has non-zero entries then an entity has to not be in this list to be purged. The names of these entities support Regex as shown below:
+The names of entities (CanonicalName) to be blacklisted (the only entities that will not be purged), if blacklist has non-zero entries then an entity has to not be in this list to be purged. The names of these entities support Regex as shown below:
 
 ```json
 "blacklist": ["net.minecraft.entity.passive.*"]
@@ -70,12 +70,10 @@ The above configuration will match all passive mobs in standard minecraft. (Stop
 If an entity is not specified in entitySettings (or a threshold is not specified) the default threshold is used. (If the number of entities of a type goes over the threshold it is reduced to meet it)
 
  
-
 **defaultLifetimeSeconds**
 
 if an entity is not specified in entitySettings (or lifetime is not specified) the default lifetime is used. (Once a entity has been alive longer than the lifetime it will be purged on the next 'check')
 
- 
 
 **checkTimeSeconds**
 
