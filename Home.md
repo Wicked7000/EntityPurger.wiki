@@ -1,0 +1,99 @@
+# EntityPurger
+
+## Commands
+
+***
+
+All commands require OP to be used, in singleplayer they can be used without cheats enabled. (survival)
+
+* **/entitypurge force**
+
+will cause the entitypurger to run by force (even if you have disabled with the /entitypurge disable command)
+
+* **/entitypurge enable**
+
+re-enables the timer that runs to purge entities
+
+* **/entitypurge disable**
+
+Disables the timer that runs to purge entities
+
+* **/entitypurge list**
+
+Will list entities grouped by their name into chat (also grouped by dimension)
+
+* **/entitypurge reload**
+
+will reload the configuration file. (Any errors in loading will be sent back in the console / to the sender)
+
+* **/entitypurge look**
+
+This will display entity names above an entities head. **NOTE:** Requires the mod to be installed client-side to work.
+
+## Config
+
+***
+
+The config file will be called entitypurger.json located in the config folder after the first run of the server/client.
+
+**version**
+
+Used internally to make sure that the config file is not outdated. (DO NOT EDIT IT)
+
+
+**logging**
+
+This will enable logging when entities are purged. (true/false, default: false)
+
+ 
+
+**whitelist**
+
+The names of entities to be whitelisted (the only entities that will purged), if whitelist has non-zero entries then an entity has to be in this list to be purged.
+
+ 
+
+**blacklist**
+
+The names of entities to be blacklisted (the only entities that will not be purged), if blacklist has non-zero entries then an entity has to not be in this list to be purged.
+
+ 
+
+**defaultThreshold**
+
+If an entity is not specified in entitySettings (or a threshold is not specified) the default threshold is used. (If the number of entities of a type goes over the threshold it is reduced to meet it)
+
+ 
+
+**defaultLifetimeSeconds**
+
+if an entity is not specified in entitySettings (or lifetime is not specified) the default lifetime is used. (Once a entity has been alive longer than the lifetime it will be purged on the next 'check')
+
+ 
+
+**checkTimeSeconds**
+
+How many seconds before 'checking' where thresholds and lifetimes are evaluated and entities are purged. (Decreasing this to a very low value will negatively affect performance)
+
+**purgeTamedEntities**
+
+Will determine if the purge operation will purge entities that have been tamed by a player.
+ 
+**entitySettings**
+
+Specific settings for an entity each entry can look like shown below:
+```json
+{
+"entityId": "net.minecraft.entity.passive.EntityCow",
+"useThreshold": true,
+"threshold": 40
+}
+```
+
+**entityId**(required) -> The entity to configure
+
+**useThreshold** (required) -> Set this to true to use thresholds and false to use lifetime
+
+**threshold** (optional) -> Once the number of entities of that type exceed the threshold reduce it back to the threshold.
+
+**lifetime** (optional) -> The number of seconds the entity can exist before being purged (only works if useThreshold is false)
