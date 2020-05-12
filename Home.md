@@ -84,9 +84,9 @@ Will determine if the purge operation will purge entities that have been tamed b
 Specific settings for an entity each entry can look like shown below:
 ```json
 {
-"entityId": "net.minecraft.entity.passive.EntityCow",
-"useThreshold": true,
-"threshold": 40
+    "entityId": "net.minecraft.entity.passive.EntityCow",
+    "useThreshold": true,
+    "threshold": 40
 }
 ```
 
