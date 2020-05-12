@@ -29,7 +29,8 @@ Reloads the entitypurger configuration file. (Any errors in loading will be sent
 * **/entitypurge look**
 
 Toggles look mode on/off,
-Look mode will display entity names (Canonical Name) above an entity. Primarily used to help find the names of entities that may be causing problems especially with mod entities where the canonical name may not be known. **NOTE:** Requires the mod to be installed client-side to work.
+Look mode will display entity names (Canonical Name) above an entity. Primarily used to help find the names of entities that may be causing problems especially with mod entities where the canonical name may not be known. 
+**NOTE:** Requires the mod to be installed client-side to work.
 
 ## Config
 
