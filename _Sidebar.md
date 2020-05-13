@@ -2,3 +2,6 @@
 [Entity Purger 1.2.1](https://github.com/Wicked7000/EntityPurger/wiki)
 # Legacy Versions
 [Entity Purger 1.2](https://github.com/Wicked7000/EntityPurger/wiki/EntityPurger-1.2)
+
+## How to upgrade
+[]
