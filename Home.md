@@ -1,4 +1,4 @@
-# EntityPurger
+# EntityPurger 1.2.1
 
 ## Commands
 
@@ -97,7 +97,20 @@ Specific settings for an entity each entry can look like shown below:
 }
 ```
 
-**entityId**(required) -> The entity to configure
+**entityId**(required) -> The entity to configure (this also supports regex in the same fashion as blacklist and whitelist), keep in mind that the entitySettings are ordered so the following below would allow for Pigs to have different settings to the rest of the passive entitys:
+
+```json
+{
+    "entityId": "net.minecraft.entity.passive.EntityPig",
+    "useThreshold": true,
+    "threshold": 20
+},
+{
+    "entityId": "net.minecraft.entity.passive.*",
+    "useThreshold": true,
+    "threshold": 1
+}
+```
 
 **useThreshold** (required) -> Set this to true to use thresholds and false to use lifetime
 
