@@ -1,4 +1,4 @@
-# EntityPurger 1.2.1
+# EntityPurger 1.2.2
 
 ## Commands
 
@@ -86,6 +86,14 @@ How many seconds before 'checking' where thresholds and lifetimes are evaluated 
 
 Will determine if the purge operation will purge entities that have been tamed by a player.
  
+**blacklistedChunksNearPlayer**
+
+How many chunks around a player will not be purged. (Recommended to be set between 3-5)
+
+**claimedChunksAreBlacklisted**
+
+Will not purge entities that are within claimed chunks (Requires **FTBUtilities** to work)
+
 **entitySettings**
 
 Specific settings for an entity each entry can look like shown below:
