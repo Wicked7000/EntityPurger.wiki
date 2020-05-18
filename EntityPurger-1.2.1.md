@@ -1,5 +1,9 @@
 # EntityPurger 1.2.1
 
+## Known Bugs:
+- EntitySettings is not correctly handled as in-order.
+- Issues with default config replacing user config even when valid (when upgrading from EntityPurger < 1.2.1)
+
 ## Commands
 
 ***
