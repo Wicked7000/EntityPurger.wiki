@@ -1,7 +1,4 @@
-# EntityPurger 1.2.2
-
-## Known Bugs:
-- FTB Utilities integration currently does not work.
+# EntityPurger 1.2.2.1
 
 ## Commands
 
