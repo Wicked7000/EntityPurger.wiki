@@ -1,4 +1,4 @@
-# EntityPurger 1.2.2.1
+# EntityPurger 1.2.3
 
 ## Commands
 
@@ -72,12 +72,6 @@ The above configuration will match all passive mobs in standard minecraft. (Stop
 
 If an entity is not specified in entitySettings (or a threshold is not specified) the default threshold is used. (If the number of entities of a type goes over the threshold it is reduced to meet it)
 
- 
-**defaultLifetimeSeconds**
-
-if an entity is not specified in entitySettings (or lifetime is not specified) the default lifetime is used. (Once a entity has been alive longer than the lifetime it will be purged on the next 'check')
-
-
 **checkTimeSeconds**
 
 How many seconds before 'checking' where thresholds and lifetimes are evaluated and entities are purged. (Decreasing this to a very low value will negatively affect performance)
@@ -99,9 +93,11 @@ Will not purge entities that are within claimed chunks (Requires **FTBUtilities*
 Specific settings for an entity each entry can look like shown below:
 ```json
 {
-    "entityId": "net.minecraft.entity.passive.EntityCow",
-    "useThreshold": true,
-    "threshold": 40
+    "entityId": "net.minecraft.entity.item.EntityXPOrb",
+    "threshold": 100,
+    "lifetime": 120,
+    "overrideClaimedChunk": true,
+    "overridePlayerChunk": true
 }
 ```
 
@@ -110,18 +106,19 @@ Specific settings for an entity each entry can look like shown below:
 ```json
 {
     "entityId": "net.minecraft.entity.passive.EntityPig",
-    "useThreshold": true,
     "threshold": 20
 },
 {
     "entityId": "net.minecraft.entity.passive.*",
-    "useThreshold": true,
     "threshold": 1
 }
 ```
-
-**useThreshold** (required) -> Set this to true to use thresholds and false to use lifetime
-
 **threshold** (optional) -> Once the number of entities of that type exceed the threshold reduce it back to the threshold.
 
-**lifetime** (optional) -> The number of seconds the entity can exist before being purged (only works if useThreshold is false)
+**lifetime** (optional) -> The number of seconds the entity can exist before being purged. 
+
+**NOTE:** If both threshold and lifetime are set it will first run via the ticks it has existed and if still needed will do threshold based purging.
+
+**overrideClaimedChunk** (optional) -> Allows this entityId to still be killed even inside a claimed chunk
+
+**overridePlayerChunk** (optional) -> Allows for the entityId to still be killed even when near a player. (blacklistedChunksNearPlayer)
