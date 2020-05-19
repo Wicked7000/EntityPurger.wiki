@@ -101,7 +101,7 @@ Specific settings for an entity each entry can look like shown below:
 }
 ```
 
-**entityId**(required) -> The entity to configure (this also supports regex in the same fashion as blacklist and whitelist), keep in mind that the entitySettings are ordered so the following below would allow for Pigs to have different settings to the rest of the passive entitys:
+**entityId** (required) -> The entity to configure (this also supports regex in the same fashion as blacklist and whitelist), keep in mind that the entitySettings are ordered so the following below would allow for Pigs to have different settings to the rest of the passive entitys:
 
 ```json
 {
