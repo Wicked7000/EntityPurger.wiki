@@ -88,6 +88,10 @@ Will determine if the purge operation will purge entities named by a player can 
 
 How many chunks around a player will not be purged. (Recommended to be set between 3-5)
 
+**ftbUtilsIntegration**
+
+Determines if to enable/disable ftbUtils integration (Client/Server needs to be restarted to take effect, reload won't work)
+
 **claimedChunksAreBlacklisted**
 
 Will not purge entities that are within claimed chunks (Requires **FTBUtilities** to work)
