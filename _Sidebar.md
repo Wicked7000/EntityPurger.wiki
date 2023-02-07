@@ -2,6 +2,7 @@
 [Entity Purger 1.2.3](https://github.com/Wicked7000/EntityPurger/wiki)
 
 # Legacy Versions
+* [Entity Purger 1.2.2](https://github.com/Wicked7000/EntityPurger/wiki/EntityPurger-1.2.3)
 * [Entity Purger 1.2.2](https://github.com/Wicked7000/EntityPurger/wiki/EntityPurger-1.2.2.1)
 * [Entity Purger 1.2.2](https://github.com/Wicked7000/EntityPurger/wiki/EntityPurger-1.2.2)
 * [Entity Purger 1.2.1](https://github.com/Wicked7000/EntityPurger/wiki/EntityPurger-1.2.1)
