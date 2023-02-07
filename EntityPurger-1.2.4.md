@@ -1,4 +1,4 @@
-# EntityPurger 1.2.3
+# EntityPurger 1.2.4
 
 ## Commands
 
@@ -50,21 +50,21 @@ This will enable logging when entities are purged. (true/false, default: false)
 
  
 
-**whitelist**
+**allowlist**
 
 The names of entities (CanonicalName) to be whitelisted (the only entities that will purged), if whitelist has non-zero entries then an entity has to be in this list to be purged. The names of these entities support Regex as show below:
 
 ```json
-"whitelist": ["net.minecraft.entity.passive.*"]
+"allowlist": ["net.minecraft.entity.passive.*"]
 ```
 The above configuration will match all passive mobs in standard minecraft. (Allowing them to be purged)
 
-**blacklist**
+**blocklist**
 
 The names of entities (CanonicalName) to be blacklisted (the only entities that will not be purged), if blacklist has non-zero entries then an entity has to not be in this list to be purged. The names of these entities support Regex as shown below:
 
 ```json
-"blacklist": ["net.minecraft.entity.passive.*"]
+"blocklist": ["net.minecraft.entity.passive.*"]
 ```
 The above configuration will match all passive mobs in standard minecraft. (Stopping them from being purged)
 
@@ -80,6 +80,10 @@ How many seconds before 'checking' where thresholds and lifetimes are evaluated 
 
 Will determine if the purge operation will purge entities that have been tamed by a player.
  
+**purgeNamedEntities**
+
+Will determine if the purge operation will purge entities named by a player can be purged.
+
 **blacklistedChunksNearPlayer**
 
 How many chunks around a player will not be purged. (Recommended to be set between 3-5)
